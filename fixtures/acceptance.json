@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-11-23",
+  "skills": [
+    {"id":"api","name":"API Engineering","minutesPerLevel":12,"prerequisites":{}},
+    {"id":"sql","name":"SQL","minutesPerLevel":8,"prerequisites":{}},
+    {"id":"data","name":"Data Engineering","minutesPerLevel":12,"prerequisites":{"sql":60}}
+  ],
+  "people": [
+    {"id":"asha","name":"Asha Rao","skills":{"api":95,"sql":86,"data":90},"allocation":480,"availability":{},"study":{}},
+    {"id":"ravi","name":"Ravi Mehta","skills":{"api":85,"sql":55,"data":50},"allocation":480,"availability":{},"study":{"2026-11-23":120,"2026-11-24":120}}
+  ],
+  "slots": [
+    {"id":"api","name":"API Engineer","project":"Customer Platform","start":"2026-11-25","end":"2026-12-05","demand":480,"priority":3,"required":true,"mandatory":{"api":80},"preferred":{}},
+    {"id":"data","name":"Data Engineer","project":"Customer Platform","start":"2026-11-25","end":"2026-12-05","demand":480,"priority":3,"required":true,"mandatory":{"data":80},"preferred":{}}
+  ],
+  "moveCost": 25
+}

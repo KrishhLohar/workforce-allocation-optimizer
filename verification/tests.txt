@@ -1,0 +1,12 @@
+test_roles_login_origin_and_logout (test_http.HttpTest.test_roles_login_origin_and_logout) ... ok
+test_against_exhaustive_search (test_optimizer.StaffingTest.test_against_exhaustive_search) ... ok
+test_checked_overlapping_capacity_and_locks (test_optimizer.StaffingTest.test_checked_overlapping_capacity_and_locks) ... ok
+test_handbook_case_and_readiness (test_optimizer.StaffingTest.test_handbook_case_and_readiness) ... ok
+test_no_edges_equivalent_ties_and_repeated_input (test_optimizer.StaffingTest.test_no_edges_equivalent_ties_and_repeated_input) ... ok
+test_prerequisite_cycle_and_shared_training_path (test_optimizer.StaffingTest.test_prerequisite_cycle_and_shared_training_path) ... ok
+test_versioned_approval_discards_stale_proposals (test_optimizer.StaffingTest.test_versioned_approval_discards_stale_proposals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.153s
+
+OK

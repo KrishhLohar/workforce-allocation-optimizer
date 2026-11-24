@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Staffing Studio</title>
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="mast"><div class="wrap"><strong>Staffing Studio</strong><div id="identity" hidden><span id="user"></span><button id="signout" class="quiet">Sign out</button></div></div></header>
+<main class="wrap">
+  <section id="signin" class="panel signin">
+    <h1>Open the planning workspace</h1>
+    <p>Sign in as a planner to prepare allocations or as a manager to approve them.</p>
+    <form id="login">
+      <label>Username<input name="user" autocomplete="username" required></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+      <button>Sign in</button>
+      <p class="status error" id="login-message" role="status"></p>
+    </form>
+  </section>
+  <div id="workspace" hidden>
+    <section class="hero">
+      <div><h1>Resource planning</h1><p id="baseline"></p></div>
+      <div class="actions"><button class="secondary" id="edit">Edit scenario</button><button id="solve">Generate plan</button></div>
+    </section>
+    <p class="status" id="message" role="status"></p>
+    <section id="metrics" class="metrics" aria-label="Planning indicators"></section>
+    <section class="layout">
+      <article class="panel content">
+        <div class="section-head"><div><h2>Allocation review</h2><p id="plan-summary"></p></div><button id="approve" hidden>Approve plan</button></div>
+        <div class="scroll"><table><thead><tr><th>Role</th><th>Work window</th><th>Assignee</th><th>Fit</th></tr></thead><tbody id="assignments"></tbody></table></div>
+      </article>
+      <aside class="panel content side">
+        <h2>Plan history</h2>
+        <div id="history" class="list"></div>
+        <h2>Assignment locks</h2>
+        <p>Preserve selected assignments from the approved plan on the next run.</p>
+        <div id="locks" class="list"></div>
+      </aside>
+      <article class="panel content">
+        <h2>Changes from approved baseline</h2>
+        <div id="changes" class="list"></div>
+      </article>
+      <article class="panel content" id="notices" hidden>
+        <h2>Simulated approval notifications</h2>
+        <div id="notice-list" class="list"></div>
+      </article>
+    </section>
+  </div>
+</main>
+<dialog id="details" aria-labelledby="detail-title">
+  <div class="section-head"><h2 id="detail-title"></h2><form method="dialog"><button class="secondary">Close</button></form></div>
+  <div id="detail-content"></div>
+</dialog>
+<dialog id="editor" aria-labelledby="editor-title">
+  <div class="section-head"><h2 id="editor-title">Edit planning scenario</h2><form method="dialog"><button class="secondary">Close</button></form></div>
+  <form id="availability" class="edit-controls">
+    <label>Person<select name="person"></select></label>
+    <label>Unavailable on<input name="date" type="date" required></label>
+    <button type="submit" class="secondary">Add absence</button>
+  </form>
+  <form id="revision">
+    <label>Scenario JSON<textarea name="scenario" rows="15" spellcheck="false" required></textarea></label>
+    <p class="status" id="edit-message" role="status"></p>
+    <button>Save scenario revision</button>
+  </form>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,10 @@
+test_against_exhaustive_search (test_optimizer.StaffingTest.test_against_exhaustive_search) ... ok
+test_checked_overlapping_capacity_and_locks (test_optimizer.StaffingTest.test_checked_overlapping_capacity_and_locks) ... ok
+test_handbook_case_and_readiness (test_optimizer.StaffingTest.test_handbook_case_and_readiness) ... ok
+test_prerequisite_cycle_and_shared_training_path (test_optimizer.StaffingTest.test_prerequisite_cycle_and_shared_training_path) ... ok
+test_versioned_approval_discards_stale_proposals (test_optimizer.StaffingTest.test_versioned_approval_discards_stale_proposals) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.159s
+
+OK
